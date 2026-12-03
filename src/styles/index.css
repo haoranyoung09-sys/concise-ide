@@ -1,0 +1,129 @@
+@import "tailwindcss";
+@import "@xterm/xterm/css/xterm.css";
+
+:root,
+[data-theme="dark"] {
+  --bg-editor: #121212;
+  --bg-panel: #171717;
+  --bg-bar: #141414;
+  --bg-elevated: #1e1e1e;
+  --bg-input: #141414;
+  --bg-hover: #242424;
+  --bg-active: #2a2a2a;
+  --border: #262626;
+  --border-strong: #363636;
+  --text-primary: #eaeaea;
+  --text-secondary: #a1a1a1;
+  --text-muted: #6e6e6e;
+  --btn-primary-bg: #f4f4f5;
+  --btn-primary-hover: #e4e4e7;
+  --btn-primary-fg: #111111;
+  --scrollbar: #2e2e2e;
+  --scrollbar-hover: #424242;
+  --dot-online: #22c55e;
+  --dot-offline: #a1a1aa;
+  --icon-python: #6b9bd2;
+  --icon-rust: #c9865b;
+  --icon-cpp: #6a8ec2;
+  --icon-c: #7c96b8;
+  --icon-ts: #5b8cc7;
+  --icon-js: #c8a858;
+  --icon-json: #b69b5c;
+  --icon-html: #c77c5c;
+  --icon-css: #8a82ba;
+  --icon-md: #8e9bab;
+  --icon-shell: #6ea37d;
+  --icon-config: #8d969e;
+  --icon-git: #c47664;
+  --icon-sql: #64a0a0;
+  --icon-image: #9a86b3;
+  --icon-go: #6aa7b8;
+  --icon-java: #bf8365;
+  --git-added: #6ea37d;
+  --git-modified: #c8a858;
+  --git-deleted: #c47664;
+  --git-untracked: #6ea37d;
+}
+
+[data-theme="light"] {
+  --bg-editor: #ffffff;
+  --bg-panel: #f7f7f8;
+  --bg-bar: #fafafa;
+  --bg-elevated: #ffffff;
+  --bg-input: #ffffff;
+  --bg-hover: #ececef;
+  --bg-active: #e4e4e8;
+  --border: #e5e5e8;
+  --border-strong: #d1d1d6;
+  --text-primary: #18181b;
+  --text-secondary: #52525b;
+  --text-muted: #8e8e93;
+  --btn-primary-bg: #18181b;
+  --btn-primary-hover: #27272a;
+  --btn-primary-fg: #ffffff;
+  --scrollbar: #d4d4d8;
+  --scrollbar-hover: #a1a1aa;
+  --dot-online: #16a34a;
+  --dot-offline: #a1a1aa;
+  --icon-python: #356699;
+  --icon-rust: #a35224;
+  --icon-cpp: #355c91;
+  --icon-c: #4b6787;
+  --icon-ts: #2f65a3;
+  --icon-js: #9c7922;
+  --icon-json: #8c6f2b;
+  --icon-html: #a65232;
+  --icon-css: #5c548c;
+  --icon-md: #526170;
+  --icon-shell: #3b734c;
+  --icon-config: #5f6870;
+  --icon-git: #a64d3b;
+  --icon-sql: #2e7373;
+  --icon-image: #6c5787;
+  --icon-go: #2d7485;
+  --icon-java: #9c5736;
+  --git-added: #2f7a47;
+  --git-modified: #9c7316;
+  --git-deleted: #a63d2f;
+  --git-untracked: #2f7a47;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-editor);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-hover);
+}
+
+.monaco-editor .ghost-text-decoration,
+.monaco-editor .ghost-text-decoration-preview {
+  opacity: 0.48 !important;
+}
