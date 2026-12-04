@@ -155,7 +155,7 @@ export const EditorArea: React.FC = () => {
         ) : (
           <div className="h-full flex flex-col items-center justify-center px-6">
             <h1 className="text-lg font-semibold tracking-tight text-[var(--text-primary)] mb-1">
-              IDE
+              Concise IDE
             </h1>
             <p className="text-xs text-[var(--text-muted)] mb-7">
               Python · C++ · Rust

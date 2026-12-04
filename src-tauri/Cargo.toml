@@ -1,8 +1,11 @@
 [package]
 name = "ide"
 version = "0.1.0"
-description = "Cross-platform AI IDE with local Ollama dual-model support"
-authors = ["Team"]
+description = "Lightweight cross-platform AI IDE with local Ollama dual-model support"
+authors = ["haoranyoung09-sys"]
+license = "MIT"
+repository = "https://github.com/haoranyoung09-sys/concise-ide"
+homepage = "https://github.com/haoranyoung09-sys/concise-ide"
 edition = "2021"
 
 [lib]

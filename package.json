@@ -1,7 +1,28 @@
 {
-  "name": "ide",
+  "name": "concise-ide",
   "private": true,
   "version": "0.1.0",
+  "description": "Lightweight cross-platform AI IDE powered by Tauri 2, React, Monaco Editor, and local Ollama dual-model FIM + Agent architecture.",
+  "license": "MIT",
+  "homepage": "https://github.com/haoranyoung09-sys/concise-ide#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/haoranyoung09-sys/concise-ide.git"
+  },
+  "bugs": {
+    "url": "https://github.com/haoranyoung09-sys/concise-ide/issues"
+  },
+  "keywords": [
+    "ide",
+    "ai-ide",
+    "tauri",
+    "ollama",
+    "fim",
+    "monaco-editor",
+    "rust",
+    "react",
+    "local-ai"
+  ],
   "type": "module",
   "scripts": {
     "dev": "vite",

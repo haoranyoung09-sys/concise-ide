@@ -1,0 +1,58 @@
+name: Bug 报告 / Bug Report
+description: 反馈 Concise IDE 中的问题或异常行为
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述 / Description
+      description: 清晰简洁地描述遇到的 Bug。
+      placeholder: 例如：在 Python 文件中触发 FIM 补全后，光标位置出现重复缩进...
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 复现步骤 / Steps to Reproduce
+      placeholder: |
+        1. 打开工作区 ...
+        2. 在设置中绑定 Ollama 模型 ...
+        3. 执行操作 ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: 操作系统 / Operating System
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Linux (Ubuntu / Debian)
+        - Linux (Other)
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Concise IDE 版本 / Version
+      placeholder: 例如 v0.1.0 或 commit hash
+    validations:
+      required: true
+
+  - type: input
+    id: ollama
+    attributes:
+      label: Ollama 版本与模型（可选）/ Ollama & Models
+      placeholder: "例如 Ollama 0.6.x · FIM: qwen2.5-coder:1.5b"
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 截图或日志 / Screenshots or Logs
+      description: 如有报错截图、控制台日志或终端输出请粘贴到此处。

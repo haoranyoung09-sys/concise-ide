@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 文档与使用指南 / Documentation
+    url: https://github.com/haoranyoung09-sys/concise-ide#readme
+    about: 查看安装说明、Ollama 双模型配置与快捷键速查

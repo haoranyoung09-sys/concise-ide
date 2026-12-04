@@ -1,0 +1,26 @@
+name: 功能建议 / Feature Request
+description: 为 Concise IDE 提出新功能或体验改进建议
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 使用场景或痛点 / Problem Statement
+      description: 这个功能希望解决什么问题？
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: 期望方案 / Proposed Solution
+      description: 描述你期望的交互方式、快捷键或配置项。
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: 补充说明 / Additional Context
+      description: 相关参考、截图或对比说明（可选）。
